@@ -229,19 +229,7 @@ class ColdEmailSender:
 
 {personal_note}
 
-I'll be direct: Right now, we are looking to build a few high-impact case studies. We want to find ambitious companies where we can automate core processes or solve problems quickly and effectively.
-
-I lead AVI Collective. We aren't a typical agency with account managers and layers of red tape. We are a decentralized group of specialists obsessed with high-velocity solutions and killing manual friction.
-
-The Win-Win:
-For you: You get a custom solution that solves a real bottleneck, delivered fast and at a significantly lower cost than a traditional firm would charge.
-For us: We get a powerful, real-world case study to add to our portfolio.
-
-We don't do "corporate fluff." We focus on pure logic and shipping fast. You can get a feel for our team and how we work here: https://avic.netlify.app/
-
-What's currently eating up your team's time? If you have a task or workflow that feels like it should be fixed, I'd love to hop on a 15-minute chat. No formal pitch just tell me what's bothering you, and I'll tell you if we can fix it.
-
-Davyd Kaulko, founder of AVI Collective"""
+NOTE"""
 
         return template
 
