@@ -20,7 +20,7 @@ Columns should be in this order:
 
 ```bash
 # Step 1 — create drafts
-python step1_create_drafts.py
+python Step1.py
 ```
 
 It will ask for your spreadsheet ID (the long string in the URL between `/d/` and `/edit`). Then pick option 2 from the menu to start from row 2.
@@ -29,7 +29,7 @@ After it finishes, go to Gmail → Drafts and read through the emails. Make sure
 
 ```bash
 # Step 2 — send on schedule
-python step2_send_scheduler.py
+python Step2.py
 ```
 
 Keep the terminal open. It will wait until each scheduled time and send. If you close the terminal, sending stops — just run it again and it picks up where it left off, skipping anything already sent.
