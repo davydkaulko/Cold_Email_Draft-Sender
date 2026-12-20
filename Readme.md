@@ -1,4 +1,5 @@
-
+I'm interested in monetizing it.
+I can help you to connect and use it if you need to.
 
 **Set up your spreadsheet**
 
